@@ -540,3 +540,15 @@ footer h2 { margin: 0; color: #88631e; font: italic 500 2rem var(--serif); }
   .petal { display: none; }
   .search-focus-line, .toggle-track::after { transition: none; }
 }
+
+/* Fine-tune the visual center of the script names on mobile. */
+@media (max-width: 620px) {
+  .hero h1 > .couple-name:first-child {
+    transform: translateX(-3px); /* Jojie */
+  }
+
+  .hero h1 > .couple-name:last-child {
+    transform: translateX(-2px); /* Claudenne */
+  }
+}
+
